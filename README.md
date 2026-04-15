@@ -1,1 +1,1 @@
-# Mahabub-Mim-New-Project
+Fixed cart total and remove product function 
